@@ -24,7 +24,6 @@ newicon.svg
 newnewicon.png
 
 # Local developer config (signing team etc.)
-.env
 .claude/
 
 # Fastlane generated output
@@ -38,3 +37,4 @@ fastlane/test_output/
 node_modules/
 dist-ssr/
 /docs/
+config.bat

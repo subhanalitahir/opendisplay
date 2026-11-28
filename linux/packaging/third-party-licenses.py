@@ -17,6 +17,8 @@ import pathlib
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 LICENSE_GLOBS = ("LICENSE*", "LICENCE*", "COPYING*", "NOTICE*", "COPYRIGHT*", "UNLICENSE*")
 
 
