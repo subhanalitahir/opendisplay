@@ -6,12 +6,14 @@
   "description": "OpenDisplay landing page (Vite + React + motion). Builds into docs/ for GitHub Pages.",
   "packageManager": "pnpm@10.33.0",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr --emptyOutDir && node tools/prerender.mjs && node tools/docs.mjs",
+    "dev": "node init && vite",
+    "build": "node init && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr --emptyOutDir && node tools/prerender.mjs && node tools/docs.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
     "motion": "^12.42.0",
+    "node-fetch": "^3.3.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
